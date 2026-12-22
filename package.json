@@ -1,0 +1,30 @@
+{
+  "name": "kopay-app",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Kopay \u2014 confidential employee payroll on BNB Chain (AnomaPay track, BNB Chain Privacy Hackathon)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@anomaorg/anoma-app-sdk": "^2.0.1",
+    "@tanstack/react-query": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "viem": "^2.0.0",
+    "wagmi": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^8.0.0"
+  },
+  "author": "Ahmad Hosen",
+  "license": "UNLICENSED"
+}

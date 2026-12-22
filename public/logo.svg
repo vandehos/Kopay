@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Kopay logo">
+  <defs>
+    <linearGradient id="shield" x1="112" y1="64" x2="400" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0b90b"/>
+      <stop offset="0.55" stop-color="#ffb02e"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <linearGradient id="arms" x1="222" y1="168" x2="340" y2="344" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd95e"/>
+      <stop offset="1" stop-color="#7c5cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.08" r="0.9">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.35"/>
+      <stop offset="0.55" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#070b14"/>
+  <rect width="512" height="512" rx="112" fill="url(#glow)"/>
+  <!-- Shield: the company-owned pool that protects salaries -->
+  <path d="M256 62 L402 114 V254 C402 356 338 422 256 458 C174 422 110 356 110 254 V114 Z"
+        fill="none" stroke="url(#shield)" stroke-width="34" stroke-linejoin="round"/>
+  <!-- Letter K: stem -->
+  <path d="M198 166 V346" fill="none" stroke="#f0b90b" stroke-width="42" stroke-linecap="round"/>
+  <!-- Letter K: arms, meeting at the keyhole -->
+  <path d="M336 166 L226 254 L342 346" fill="none" stroke="url(#arms)" stroke-width="42"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Keyhole at the junction: only the employee's key opens the claim -->
+  <circle cx="226" cy="254" r="21" fill="#070b14" stroke="#ffd95e" stroke-width="10"/>
+</svg>

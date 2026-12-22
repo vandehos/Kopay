@@ -1,0 +1,33 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Environment files and secrets — never commit real values.
+# Only the template with empty values may be tracked.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*secret*
+*credential*
+wallet.json
+*keypair*
+
+# Logs and OS/editor noise
+*.log
+npm-debug.log*
+.DS_Store
+.idea/
+.vscode/
+
+contracts/.keys/
+contracts/out/
+contracts/cache/
